@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-01 04:54:23 UTC",
+  "last_updated": "2026-12-01 23:18:35 UTC",
   "timeframe": "15m",
   "mtf": "1h",
   "pairs": [
     {
       "symbol": "EURUSD",
-      "price": 1.08944,
+      "price": 1.08648,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
         "trend": false,
-        "channel": false,
-        "macd": false,
+        "channel": true,
+        "macd": true,
         "mtf": true,
         "ses": false
       },
-      "conditions_met": 1
+      "conditions_met": 3
     },
     {
       "symbol": "USDJPY",
-      "price": 159.69299,
+      "price": 160.78,
       "signal": "WAIT",
       "direction": "BULL",
       "conditions": {
@@ -33,21 +33,49 @@
     },
     {
       "symbol": "GBPUSD",
-      "price": 1.30524,
+      "price": 1.30196,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
         "trend": false,
+        "channel": true,
+        "macd": true,
+        "mtf": true,
+        "ses": false
+      },
+      "conditions_met": 3
+    },
+    {
+      "symbol": "AUDUSD",
+      "price": 0.66269,
+      "signal": "WAIT",
+      "direction": "BEAR",
+      "conditions": {
+        "trend": false,
+        "channel": true,
+        "macd": true,
+        "mtf": true,
+        "ses": false
+      },
+      "conditions_met": 3
+    },
+    {
+      "symbol": "USDCAD",
+      "price": 1.4271,
+      "signal": "WAIT",
+      "direction": "BULL",
+      "conditions": {
+        "trend": true,
         "channel": false,
         "macd": false,
         "mtf": true,
         "ses": false
       },
-      "conditions_met": 1
+      "conditions_met": 2
     },
     {
-      "symbol": "AUDUSD",
-      "price": 0.66414,
+      "symbol": "USDCHF",
+      "price": 0.84687,
       "signal": "WAIT",
       "direction": "BULL",
       "conditions": {
@@ -60,78 +88,50 @@
       "conditions_met": 4
     },
     {
-      "symbol": "USDCAD",
-      "price": 1.4264,
+      "symbol": "NZDUSD",
+      "price": 0.54215,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
         "trend": false,
         "channel": true,
         "macd": true,
-        "mtf": false,
+        "mtf": true,
         "ses": false
       },
-      "conditions_met": 2
+      "conditions_met": 3
     },
     {
-      "symbol": "USDCHF",
-      "price": 0.84094,
+      "symbol": "EURJPY",
+      "price": 174.63,
       "signal": "WAIT",
       "direction": "BULL",
       "conditions": {
         "trend": true,
-        "channel": false,
-        "macd": false,
+        "channel": true,
+        "macd": true,
         "mtf": true,
         "ses": false
       },
-      "conditions_met": 2
-    },
-    {
-      "symbol": "NZDUSD",
-      "price": 0.54342,
-      "signal": "WAIT",
-      "direction": "BEAR",
-      "conditions": {
-        "trend": false,
-        "channel": false,
-        "macd": false,
-        "mtf": true,
-        "ses": false
-      },
-      "conditions_met": 1
-    },
-    {
-      "symbol": "EURJPY",
-      "price": 173.91701,
-      "signal": "WAIT",
-      "direction": "BEAR",
-      "conditions": {
-        "trend": false,
-        "channel": false,
-        "macd": false,
-        "mtf": true,
-        "ses": false
-      },
-      "conditions_met": 1
+      "conditions_met": 4
     },
     {
       "symbol": "GBPJPY",
-      "price": 208.42799,
+      "price": 209.31599,
       "signal": "WAIT",
-      "direction": "BEAR",
+      "direction": "BULL",
       "conditions": {
-        "trend": false,
-        "channel": false,
-        "macd": false,
+        "trend": true,
+        "channel": true,
+        "macd": true,
         "mtf": true,
         "ses": false
       },
-      "conditions_met": 1
+      "conditions_met": 4
     },
     {
       "symbol": "EURGBP",
-      "price": 0.83438,
+      "price": 0.83421,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
