@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 22:59:10 UTC",
+  "last_updated": "2026-12-19 01:55:56 UTC",
   "timeframe": "15m",
   "mtf": "1h",
   "pairs": [
@@ -61,7 +61,7 @@
     },
     {
       "symbol": "USDCAD",
-      "price": 1.4426,
+      "price": 1.4423,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
