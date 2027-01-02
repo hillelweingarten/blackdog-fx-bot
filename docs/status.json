@@ -1,11 +1,11 @@
 {
-  "last_updated": "2027-01-01 20:01:48 UTC",
+  "last_updated": "2027-01-02 01:09:09 UTC",
   "timeframe": "15m",
   "mtf": "1h",
   "pairs": [
     {
       "symbol": "EURUSD",
-      "price": 1.05519,
+      "price": 1.05441,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
@@ -33,7 +33,7 @@
     },
     {
       "symbol": "GBPUSD",
-      "price": 1.26669,
+      "price": 1.2677,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
@@ -103,7 +103,7 @@
     },
     {
       "symbol": "EURJPY",
-      "price": 171.786,
+      "price": 171.554,
       "signal": "WAIT",
       "direction": "BEAR",
       "conditions": {
